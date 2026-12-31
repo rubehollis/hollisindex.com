@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Contractor Bookkeeping · Hollis Index</title>
+<meta name="description" content="Bookkeeping, job costing and WIP schedules for U.S. contractors. Answer a few questions and request a free review of your books.">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+:root{color-scheme:light;--navy:#0f2537;--slate:#334155;--muted:#64748b;--bronze:#8c6239;--tint:#f8fafc;--line:#cbd5e1;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--slate);font:17px/1.6 var(--sans)}
+[hidden]{display:none!important}
+.wrap{max-width:848px;margin:0 auto;padding:0 24px}
+h1,h2{font-family:var(--serif);color:var(--navy);line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(32px,5vw,46px)}h2{font-size:clamp(25px,3.2vw,32px)}
+p{margin:0;max-width:66ch}
+a{color:var(--navy)}
+a:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible{outline:3px solid var(--bronze);outline-offset:2px}
+.brand{font:700 25px/1.2 var(--serif);color:var(--navy);text-transform:uppercase;letter-spacing:.03em;padding:22px 0 16px;border-bottom:2px solid var(--navy)}
+.hero{padding:48px 0 44px}.hero>*+*{margin-top:18px}
+.label{font-weight:700;font-size:15px;color:var(--bronze)}
+.lede{font-size:19px}
+.note{font-size:15px;color:#526077}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:50px;padding:10px 24px;background:var(--navy);border:1px solid var(--navy);color:#fff;font:600 16px/1.3 var(--sans);text-decoration:none;cursor:pointer}
+.btn:hover{background:#1b3a54}.btn:disabled{opacity:.7;cursor:default}
+ol{list-style:none;counter-reset:s;margin:0;padding:24px;background:var(--tint);border:1px solid var(--line);display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:18px 28px}
+li{counter-increment:s}li::before{content:counter(s) '. ';font-weight:700;color:var(--navy)}
+#request{padding:48px 0 64px}
+form{margin-top:24px;border:1px solid var(--navy);padding:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px 24px;align-items:end}
+form label span{display:block;font-weight:600;font-size:16px;line-height:1.4;color:var(--navy);margin-bottom:6px}
+form input,form select{width:100%;min-height:48px;padding:10px 12px;border:1px solid var(--muted);border-radius:0;font:16px/1.5 var(--sans);color:var(--navy);background:#fff}
+.full{grid-column:1/-1;max-width:none}
+.notice{background:var(--tint);border:1px solid var(--line);border-left:4px solid var(--bronze);padding:14px 18px;font-size:16px}
+[aria-invalid=true]{border-color:#a61b1b!important}
+.error{color:#a61b1b}
+.pot{position:absolute;left:-9999px;width:200px!important}
+#bk_done{margin-top:24px;border:1px solid var(--navy);padding:28px}#bk_done p+p{margin-top:10px}#bk_done:focus{outline:0}
+footer{border-top:2px solid var(--navy);padding:28px 0 44px;font-size:15px}footer p{max-width:none}
+@media(max-width:500px){form,#bk_done{padding:20px 16px}.btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="wrap"><div class="brand">Hollis Index</div></header>
+<main class="wrap">
+<section class="hero">
+  <p class="label">For contractors · Bookkeeping</p>
+  <h1>Get your books in order. Know which jobs make money.</h1>
+  <p class="lede">Answer a few questions about your books. If it's a fit, Hollis Index will connect you with a bookkeeping firm that works with U.S. contractors: they reconcile your accounts every month, track costs and revenue job by job, and keep a work-in-progress (WIP) schedule so you have numbers ready for your CPA, lender, or surety.</p>
+  <p class="note">Works inside your own QuickBooks or JobTread · Catch-up and clean-up for books that fell behind · Not a CPA firm</p>
+  <p><a class="btn" href="#request">Get started</a></p>
+</section>
+<ol>
+  <li>Tell us about your work and who keeps your books today.</li>
+  <li>The bookkeeping team reviews your books for free.</li>
+  <li>They run a first-month pilot on your current month's books, with no obligation to continue.</li>
+</ol>
+<section id="request">
+  <h2>Request my free review</h2>
+  <form id="bkForm" novalidate>
+    <label><span>Company</span><input type="text" name="company" id="bk_company" autocomplete="organization" required></label>
+    <label><span>Your name</span><input type="text" name="name" id="bk_name" autocomplete="name" required></label>
+    <label><span>Email</span><input type="email" name="email" id="bk_email" autocomplete="email" required></label>
+    <label><span>Phone</span><input type="tel" name="phone" id="bk_phone" autocomplete="tel" inputmode="tel" required></label>
+    <label><span>Your trade</span><input type="text" name="trade" id="bk_trade" placeholder="Pools, roofing, remodeling…" required></label>
+    <label><span>Residential or commercial</span><select name="work_type" id="bk_type" required><option value="">Choose one</option><option>Residential</option><option>Commercial</option><option>Both</option></select></label>
+    <label><span>State</span><input type="text" name="state" id="bk_state" autocomplete="address-level1" required></label>
+    <label><span>Who keeps your books today?</span><select name="bookkeeper" id="bk_keeper" required><option value="">Choose one</option><option>Myself</option><option>Office staff</option><option>An outside bookkeeper</option><option>Nobody right now</option></select></label>
+    <label><span>Which software do you use?</span><select name="software" id="bk_software" required><option value="">Choose one</option><option>QuickBooks Online</option><option>QuickBooks Desktop</option><option>JobTread</option><option>Other</option><option>None</option></select></label>
+    <label><span>Do you know which jobs make money and which lose it?</span><select name="job_profit" id="bk_jobs" required><option value="">Choose one</option><option>Yes</option><option>Roughly</option><option>No</option></select></label>
+    <label><span>Are your books up to date?</span><select name="behind" id="bk_behind" required><option value="">Choose one</option><option>Up to date</option><option>A month or two behind</option><option>More than two months behind</option><option>Not sure</option></select></label>
+    <label><span>Do you need job costing or a WIP schedule for bonding or a lender?</span><select name="wip" id="bk_wip" required><option value="">Choose one</option><option>Yes</option><option>No</option><option>Not sure</option></select></label>
+    <label><span>Annual revenue</span><select name="revenue" id="bk_revenue" required><option value="">Choose one</option><option>Under $250k</option><option>$250k–$1M</option><option>$1M–$5M</option><option>Over $5M</option></select></label>
+    <label><span>When do you want help?</span><select name="timing" id="bk_timing" required><option value="">Choose one</option><option>Now</option><option>Within 3 months</option><option>Just looking</option></select></label>
+    <p class="notice full">If it looks like a fit, we'll pass your answers to Balanzly, an independent bookkeeping firm for contractors, who will contact you. Hollis Index is paid a referral fee if you become their client. Balanzly is not a CPA firm and does not replace your CPA.</p>
+    <input class="pot" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p class="error full" id="bk_error" role="alert" hidden></p>
+    <div class="full"><button class="btn" type="submit" id="bk_submit">Request my free review</button></div>
+    <p class="note full">Questions? Write <a href="mailto:rube@hollisindex.com">rube@hollisindex.com</a> or call <a href="tel:+17863833084">786.383.3084</a>. See our <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</p>
+  </form>
+  <div id="bk_done" tabindex="-1" hidden><p><strong>Thanks.</strong> We'll be in touch within two business days.</p><p>Questions in the meantime? Write <a href="mailto:rube@hollisindex.com">rube@hollisindex.com</a>.</p></div>
+</section>
+</main>
+<footer><div class="wrap">
+  <p>Hollis Index is a service of Timberseek LLC. · 7901 4th St N, Ste 300, St. Petersburg, FL 33702</p>
+  <p><a href="mailto:support@hollisindex.com">support@hollisindex.com</a> · <a href="tel:+17863833084">786.383.3084</a></p>
+</div></footer>
+<script>
+(function () {
+  var FORMSPREE_ID = 'xgakrrzl';
+  var form = document.getElementById('bkForm');
+  var $ = function (id) { return document.getElementById(id); };
+  var err = $('bk_error');
+  var v = function (id) { return $(id).value.trim(); };
+  function fail(msg, el) {
+    err.textContent = msg; err.hidden = false;
+    if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); }
+  }
+  form.addEventListener('input', function (e) { e.target.removeAttribute('aria-invalid'); err.hidden = true; });
+  form.addEventListener('change', function (e) { e.target.removeAttribute('aria-invalid'); err.hidden = true; });
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    err.hidden = true;
+    var need = [['bk_company', 'your company'], ['bk_name', 'your name'], ['bk_email', 'your email'], ['bk_phone', 'your phone'],
+                ['bk_trade', 'your trade'], ['bk_type', 'residential or commercial'], ['bk_state', 'your state'],
+                ['bk_keeper', 'who keeps your books'], ['bk_software', 'your software'], ['bk_jobs', 'whether you know which jobs make money'],
+                ['bk_behind', 'whether your books are up to date'], ['bk_wip', 'whether you need job costing or a WIP'],
+                ['bk_revenue', 'your annual revenue'], ['bk_timing', 'when you want help']];
+    for (var i = 0; i < need.length; i++) {
+      if (!v(need[i][0])) return fail('Please add ' + need[i][1] + '.', $(need[i][0]));
+    }
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('bk_email'))) return fail('That email doesn\'t look right.', $('bk_email'));
+    
+    // Vetting. Three outcomes:
+    //   fit     -> (US state, revenue $1M+, wants help within 3 months, clear need) subject "Balanzly introduction:", forwarded to Balanzly by the Outlook rule
+    //   review  -> subject "Bookkeeping enquiry, review:", stays with Rube
+    //   notfit  -> subject "Bookkeeping enquiry, not a fit:", stays with Rube
+    var STATES = 'AL AK AZ AR CA CO CT DE DC FL GA HI ID IL IN IA KS KY LA ME MD MA MI MN MS MO MT NE NV NH NJ NM NY NC ND OH OK OR PA RI SC SD TN TX UT VT VA WA WV WI WY'.split(' ');
+    var NAMES = ['alabama','alaska','arizona','arkansas','california','colorado','connecticut','delaware','district of columbia','florida','georgia','hawaii','idaho','illinois','indiana','iowa','kansas','kentucky','louisiana','maine','maryland','massachusetts','michigan','minnesota','mississippi','missouri','montana','nebraska','nevada','new hampshire','new jersey','new mexico','new york','north carolina','north dakota','ohio','oklahoma','oregon','pennsylvania','rhode island','south carolina','south dakota','tennessee','texas','utah','vermont','virginia','washington','west virginia','wisconsin','wyoming'];
+    var st = v('bk_state').replace(/\./g, '').toLowerCase();
+    var usState = STATES.indexOf(st.toUpperCase()) >= 0 || NAMES.indexOf(st) >= 0;
+    var keeper = v('bk_keeper'), behind = v('bk_behind'), jobs = v('bk_jobs'), wip = v('bk_wip');
+    var strong = [];
+    if (keeper === 'Myself' || keeper === 'Nobody right now') strong.push('books kept by ' + (keeper === 'Myself' ? 'the owner' : 'nobody'));
+    if (behind === 'A month or two behind' || behind === 'More than two months behind') strong.push('books ' + behind.toLowerCase());
+    if (jobs === 'No') strong.push("doesn't know which jobs make money");
+    if (wip === 'Yes') strong.push('needs job costing or WIP');
+    var weak = jobs === 'Roughly' || behind === 'Not sure' || wip === 'Not sure';
+    var rev = v('bk_revenue');
+    var bigEnough = rev === '$1M–$5M' || rev === 'Over $5M';
+    var ready = v('bk_timing') !== 'Just looking';
+    var outcome, why = [];
+    if (!strong.length && !weak) {
+      outcome = 'notfit'; why.push('no sign of need: books kept up to date, and the owner knows which jobs make money');
+    } else if (usState && bigEnough && ready && strong.length) {
+      outcome = 'fit';
+    } else {
+      outcome = 'review';
+      if (!usState) why.push('state not recognised as a US state');
+      if (!bigEnough) why.push('revenue ' + (rev === 'Under $250k' ? 'under $250k' : '$250k–$1M') + ', under the $1M floor');
+      if (!ready) why.push('just looking');
+      if (!strong.length) why.push('only weak signs of need (Roughly or Not sure answers)');
+    }
+    var LABEL = { fit: 'Balanzly introduction (fit)', review: 'Bookkeeping enquiry (review before forwarding)', notfit: 'Bookkeeping enquiry (not a fit)' };
+    var PREFIX = { fit: 'Balanzly introduction: ', review: 'Bookkeeping enquiry, review: ', notfit: 'Bookkeeping enquiry, not a fit: ' };
+    var company = v('bk_company');
+    var data = new FormData();
+    data.append('Request', LABEL[outcome]);
+    data.append(outcome === 'fit' ? 'Signs of need' : 'Why', (outcome === 'fit' ? strong : why).join('; '));
+    data.append('Introduced by', 'Rube Hollis, Hollis Index, a service of Timberseek LLC (rube@hollisindex.com, 786.383.3084)');
+    data.append('Company', company);
+    data.append('Contact', v('bk_name') + ' <' + v('bk_email') + '>, ' + v('bk_phone'));
+    data.append('Work', v('bk_trade') + ' · ' + v('bk_type') + ' · ' + v('bk_state'));
+    data.append('Who keeps the books', v('bk_keeper'));
+    data.append('Software', v('bk_software'));
+    data.append('Knows which jobs make money', v('bk_jobs'));
+    data.append('Books up to date', v('bk_behind'));
+    data.append('Needs job costing or WIP for bonding or a lender', v('bk_wip'));
+    data.append('Annual revenue', v('bk_revenue'));
+    data.append('Wants help', v('bk_timing'));
+    data.append('Notice', 'Shown that answers go to Balanzly and that Hollis Index is paid a referral fee');
+    data.append('_subject', PREFIX[outcome] + company + ' (' + v('bk_trade') + ', ' + v('bk_state') + ')');
+    data.append('_replyto', v('bk_email'));
+    data.append('_gotcha', form.querySelector('input[name="_gotcha"]').value);
+    var btn = $('bk_submit'); btn.disabled = true; btn.textContent = 'Sending…';
+    fetch('https://formspree.io/f/' + FORMSPREE_ID, { method: 'POST', body: data, headers: { Accept: 'application/json' } })
+      .then(function (r) {
+        if (!r.ok) throw new Error('HTTP ' + r.status);
+        form.hidden = true; $('bk_done').hidden = false; $('bk_done').focus();
+      })
+      .catch(function () {
+        btn.disabled = false; btn.textContent = 'Request my free review';
+        err.innerHTML = 'That didn\'t go through. Please try again, or email <a href="mailto:rube@hollisindex.com">rube@hollisindex.com</a>.';
+        err.hidden = false;
+      });
+  });
+})();
+</script>
+</body>
+</html>
