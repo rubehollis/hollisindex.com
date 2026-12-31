@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hollis Index</title>
+<meta name="description" content="County lien and permit records for building-material suppliers: liens matched to the contractors on your books, and the contractors pulling permits in your market.">
+<link rel="canonical" href="https://hollisindex.com/">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Hollis Index">
+<meta property="og:description" content="Verified public records for commercial credit and sales.">
+<meta property="og:url" content="https://hollisindex.com/">
+<style>
+:root{color-scheme:light;--navy:#0f2537;--slate:#334155;--muted:#64748b;--bronze:#8c6239;--tint:#f8fafc;--line:#cbd5e1;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:#fff;color:var(--slate);font:17px/1.6 var(--sans)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--serif);color:var(--navy);line-height:1.2;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5vw,54px);max-width:17em}
+h2{font-size:clamp(26px,3.2vw,34px)}
+h3{font-size:21px}
+p{margin:0;max-width:66ch}
+a{color:var(--navy)}
+a:focus-visible,input:focus-visible,textarea:focus-visible,button:focus-visible{outline:3px solid var(--bronze);outline-offset:2px}
+section{padding:64px 0;border-top:1px solid var(--line)}
+.stack>*+*{margin-top:18px}
+.btn{display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:48px;padding:10px 22px;background:var(--navy);border:1px solid var(--navy);color:#fff;font:600 16px/1.3 var(--sans);text-decoration:none;cursor:pointer}
+.btn:hover{background:#1b3a54}
+.btn.alt{background:#fff;color:var(--navy)}.btn.alt:hover{background:var(--tint)}
+.note{font-size:15px;color:#526077}
+.label{font-weight:700;font-size:15px;color:var(--bronze)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media(max-width:700px){section{padding:44px 0}header nav{gap:0 15px}header nav a{font-size:15px}}
+
+header .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 28px;padding-top:22px;padding-bottom:16px;border-bottom:2px solid var(--navy)}
+.brand{font:700 25px/1.2 var(--serif);text-decoration:none}
+nav{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{padding:10px 0;color:var(--slate);text-decoration:none;font-size:16px}
+nav a:hover{text-decoration:underline}
+
+.hero{border:0;padding:64px 0 72px}
+.hero .lede{font-size:20px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+.group{border:1px solid var(--line);border-left:6px solid var(--c);margin-top:32px}
+.group>header{background:var(--tint);padding:18px 24px;border-bottom:1px solid var(--line)}
+.group>header h3{color:var(--c)}
+.group>header p{font-size:16px}
+.tier{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,5fr) 220px;gap:12px 32px;padding:24px;align-items:start}
+.tier+.tier{border-top:1px solid var(--line)}
+.tier h4{margin:0 0 4px;font:700 17px/1.4 var(--sans);color:var(--navy)}
+.price{font:700 30px/1.15 var(--serif);color:var(--navy)}
+.price small{font:400 16px var(--sans);color:var(--slate)}
+.tier .scope{font-size:16px;margin-top:6px}
+.group footer{padding:16px 24px;border-top:1px solid var(--line);font-size:16px}
+@media(max-width:820px){.tier{grid-template-columns:minmax(0,1fr);gap:14px}.tier .btn{justify-self:start}}
+
+.std{background:var(--navy);color:#e2e8f0;border:0}
+.std h2,.std h3{color:#fff}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:28px 40px;margin-top:36px}
+.cols>div{border-top:1px solid #64748b;padding-top:18px}
+.cols p{margin-top:8px}
+.std .note{color:#cbd5e1;margin-top:36px;max-width:80ch}
+
+dl{margin:28px 0 0}
+dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,3fr);gap:6px 32px;padding:16px 0;border-top:1px solid var(--line)}
+dt{font-weight:700;color:var(--navy)}dd{margin:0}
+@media(max-width:640px){dl>div{grid-template-columns:minmax(0,1fr)}}
+.cov h3{margin-top:40px}
+
+.about{display:grid;grid-template-columns:200px minmax(0,1fr);gap:40px;align-items:start}
+.about img{width:200px;height:200px;object-fit:cover;display:block}
+@media(max-width:700px){.about{grid-template-columns:minmax(0,1fr);gap:24px}.about img{width:128px;height:128px}}
+
+#start{background:var(--tint)}
+.start{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:40px 56px}
+form{background:#fff;border:1px solid var(--navy);padding:28px}
+fieldset{border:0;padding:0;margin:0 0 18px}
+legend,form label{display:block;font-weight:600;font-size:16px;color:var(--navy);margin-bottom:6px}
+.pick{display:flex!important;gap:10px;align-items:center;min-height:44px;margin:0!important;font-weight:400!important}
+.pick input{width:20px;height:20px;margin:0;accent-color:var(--navy)}
+.f{margin-bottom:16px}
+.f input,.f textarea{width:100%;min-height:48px;padding:11px 12px;border:1px solid var(--muted);font:16px/1.5 var(--sans);color:var(--navy);background:#fff}
+.f textarea{resize:vertical}
+[aria-invalid=true]{border-color:#a61b1b!important}
+#err{color:#a61b1b;margin-bottom:14px}
+.pot{position:absolute;left:-9999px}
+#done:focus{outline:0}
+
+.foot{border-top:2px solid var(--navy);padding:28px 0 44px;font-size:15px}
+.foot nav{margin-top:6px}.foot nav a{font-size:15px;text-decoration:underline}
+.foot p{max-width:none}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <a class="brand" href="#top">Hollis Index</a>
+  <nav aria-label="Main"><a href="#liens">Liens</a><a href="#permits">Permits</a><a href="#how">How it works</a><a href="#pricing">Pricing</a><a href="#about">About</a></nav>
+</div></header>
+
+<main id="top">
+<section class="hero"><div class="wrap stack">
+  <p class="label">27 daily permit feeds · 3 Florida lien counties</p>
+  <h1>Verified public records for commercial credit and sales.</h1>
+  <p class="lede">Hollis Index turns county lien and permit filings into two desks for building-material suppliers: one protects your open credit lines, the other surfaces active contractors.</p>
+  <div class="cta">
+    <a class="btn" href="#start" data-ask="check">Check my contractor accounts</a>
+    <a class="btn alt" href="#start" data-ask="sample">Request a market sample</a>
+  </div>
+  <p class="note">Primary county filings. Alerts reviewed by a person before they're sent.</p>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+  <h2>Plans and pricing</h2>
+
+  <div class="group" id="liens" style="--c:#0f2537">
+    <header><h3>Credit &amp; AR Desks: Hollis Index Liens</h3><p>Know when a contractor on your books shows up in a lien filing.</p></header>
+    <div class="tier">
+      <div><h4>Liens — Core</h4><div class="price">$149<small> a month</small></div><p class="scope">1 county, up to 50 accounts</p></div>
+      <p>County construction liens matched to the contractor on the job and ranked by <strong>liens per 100 jobs, not raw count</strong>. A weekly digest, plus <em>Open Filing</em> and <em>Elevated Activity</em> alerts checked by a person against the recorded document. Free first check on up to 100 accounts.</p>
+      <a class="btn alt" href="#start" data-ask="check">Start with a free check</a>
+    </div>
+    <div class="tier">
+      <div><h4>Liens — Desk</h4><div class="price">$299<small> a month</small></div><p class="scope">Up to 3 counties, up to 150 accounts</p></div>
+      <p>Broward, Hillsborough and Pinellas together, with priority review of scanned contractor names and email alerts for your whole team.</p>
+      <a class="btn alt" href="#start" data-ask="check" data-plan="Liens — Desk">Ask about Desk</a>
+    </div>
+    <footer><strong>Founding Florida Rate:</strong> a limited single-county rate of $99 a month for early Florida customers who take part in launch feedback.</footer>
+  </div>
+
+  <div class="group" id="permits" style="--c:#8c6239">
+    <header><h3>Sales &amp; Branch Teams: Hollis Index Permits</h3><p>See who's building in your market before the bid list goes around.</p></header>
+    <div class="tier">
+      <div><h4>Permits — Metro</h4><div class="price">$499<small> a month per metro</small></div><p class="scope">Free market sample. First month refundable.</p></div>
+      <p>Every Monday, the contractors pulling permits inside your delivery radius: who's new and who's busier, with contact details where the public permit lists them.</p>
+      <a class="btn alt" href="#start" data-ask="sample">Request a sample</a>
+    </div>
+  </div>
+
+  <div class="group" style="--c:#334155">
+    <header><h3>Cross-Desk &amp; Enterprise: unified coverage</h3><p>Credit and sales working from the same county records.</p></header>
+    <div class="tier">
+      <div><h4>Combined Bundle</h4><div class="price">$699<small> a month</small></div><p class="scope">Liens — Desk plus one Permits — Metro</p></div>
+      <p>Both desks on one invoice, for $99 a month less than buying them separately.</p>
+      <a class="btn alt" href="#start" data-ask="sample" data-plan="Combined Bundle">Ask about the bundle</a>
+    </div>
+    <div class="tier">
+      <div><h4>Bureau / Enterprise</h4><div class="price">Custom</div><p class="scope">From $1,000 a month</p></div>
+      <p>Built to your scope: multi-state permit feeds, API or ERP webhooks, custom account watchlists and dedicated briefings.</p>
+      <a class="btn alt" href="#start" data-ask="sample" data-plan="Bureau / Enterprise">Talk about scope</a>
+    </div>
+  </div>
+</div></section>
+
+<section class="std" id="how"><div class="wrap">
+  <h2>Recorded primary source. Human-reviewed before it hits your desk.</h2>
+  <div class="cols">
+    <div><h3>We start at the county</h3><p>Lien and permit filings come from official county and city records. We normalize contractor names and track what changed.</p></div>
+    <div><h3>A person checks it</h3><p>Before an Open Filing or Elevated Activity alert goes out, a person verifies the contractor's name on the recorded document and confirms the filing is still open.</p></div>
+    <div><h3>We leave out what we can't confirm</h3><p>County indexes often list the property owner, not the contractor. If the lien itself doesn't show whose job it was, we don't count it against anyone.</p></div>
+  </div>
+  <h2 style="margin-top:64px;font-size:26px">What the labels mean</h2>
+  <div class="cols">
+    <div><h3>Elevated Activity</h3><p>Open liens from several suppliers, or an open-lien rate well above the county's.</p></div>
+    <div><h3>Open Filing</h3><p>A recent filing, such as a supplier lien or tax lien, with no release on record.</p></div>
+    <div><h3>No Open Filings Found</h3><p>No confirmed open filing in the counties and dates we index. It doesn't mean that none exists.</p></div>
+  </div>
+  <p class="note">Hollis Index reports summarize public county filings matched to your monitored account list. Labels reflect filing status in indexed counties and date ranges only—not credit scores, payment recommendations, or guarantees of solvency.</p>
+</div></section>
+
+<section class="cov"><div class="wrap">
+  <h2>Live coverage</h2>
+  <h3>Hollis Index Liens</h3>
+  <dl>
+    <div><dt>Hillsborough County, FL</dt><dd>Checked daily</dd></div>
+    <div><dt>Broward County, FL</dt><dd>Checked daily. January to mid-November 2026 filings will be added when the county publishes its yearly file.</dd></div>
+    <div><dt>Pinellas County, FL</dt><dd>Updated weekly</dd></div>
+  </dl>
+  <p class="note">How soon a new filing appears depends on when each county clerk posts it.</p>
+  <h3>Hollis Index Permits</h3>
+  <dl>
+    <div><dt>Florida</dt><dd>Miami-Dade County, City of Miami, Orlando, Broward County*</dd></div>
+    <div><dt>Southeast and Texas</dt><dd>Raleigh, Asheville and Alamance County (NC), Greenville (SC), DeKalb County (GA), Nashville, New Orleans, Baton Rouge, Austin, Collin County (TX)</dd></div>
+    <div><dt>National</dt><dd>New York City, Philadelphia, Pittsburgh, Buffalo, Boston, Chicago, Columbus (OH), Denver (residential and commercial), San Francisco, Marin County and Sacramento County (CA), Peoria (AZ)</dd></div>
+  </dl>
+  <p class="note">*Broward County permit activity is tracked through recorded notices of commencement. Feeds are checked every day and delivered in a Monday digest.</p>
+</div></section>
+
+<section id="about"><div class="wrap about">
+  <img src="founder.jpg" alt="Rube Hollis" width="200" height="200">
+  <div class="stack">
+    <h2>Built from federal operations and commercial supply data</h2>
+    <p>I'm Rube Hollis, founder of Hollis Index. I built it to close a practical gap in commercial construction: credit desks spend hours pulling county records by hand while sales teams chase projects off rumors and late bid lists.</p>
+    <p>Before Hollis Index, I spent nearly seven years in federal operations at the U.S. Department of Health and Human Services, managing procurement, budgets and supply logistics for programs including the National Disaster Medical System. I studied computer programming, and I write, maintain and run the Hollis Index data pipeline myself.</p>
+    <p>I also work as an independent account manager for a lumber supplier. Hollis Index customer lists are never shared with that company, and I never use them for my own sales.</p>
+    <h3 style="margin-top:32px">An older idea of proof</h3>
+    <p>Long before digital signatures or credit bureaus, merchants relied on the split hazelwood tally stick. A clerk cut the amount owed as notches across a stick, then split it lengthwise so each side held a matching half. Neither could change the record alone. Hollis Index brings that discipline to county records: we start from the recorded document, and check it by hand before an alert goes out.</p>
+  </div>
+</div></section>
+
+<section id="start"><div class="wrap start">
+  <div class="stack">
+    <h2>See what's filing in your territory</h2>
+    <p>Send up to 100 contractor accounts for a free first check, or name a metro you cover for a free sample digest.</p>
+    <p><strong>Your account list stays private.</strong> We use it only to run your check and alerts, and never share or sell it.</p>
+    <p>Prefer to talk? Reach me at <a href="mailto:rube@hollisindex.com">rube@hollisindex.com</a> or <a href="tel:+17863833084">786.383.3084</a>.</p>
+  </div>
+  <form id="ask" novalidate>
+    <fieldset><legend>What would you like?</legend>
+      <label class="pick"><input type="radio" name="kind" id="k_check" value="check" checked> Check my contractor accounts</label>
+      <label class="pick"><input type="radio" name="kind" id="k_sample" value="sample"> A market sample</label>
+    </fieldset>
+    <div class="f"><label for="company">Company</label><input id="company" autocomplete="organization"></div>
+    <div class="f"><label for="person">Your name</label><input id="person" autocomplete="name"></div>
+    <div class="f"><label for="email">Work email</label><input id="email" type="email" autocomplete="email"></div>
+    <div class="f"><label for="phone">Phone (optional)</label><input id="phone" type="tel" autocomplete="tel"></div>
+    <div class="f"><label for="detail" id="detail_l">Contractor accounts, one per line</label><textarea id="detail" rows="5"></textarea></div>
+    <div class="f" id="lien_f"><label for="liensas">Name you file liens under (optional)</label><input id="liensas"></div>
+    <input class="pot" id="gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <p id="err" role="alert" hidden></p>
+    <button class="btn" id="send" type="submit">Send request</button>
+    <p class="note" style="margin-top:14px">See our <a href="https://timberseek.co/privacy">Privacy Policy</a> and <a href="https://timberseek.co/terms">Terms</a>.</p>
+  </form>
+  <div id="done" tabindex="-1" hidden><h3>Request received</h3><p style="margin-top:8px">We'll reply within two business days at the email you gave.</p></div>
+</div></section>
+</main>
+
+<footer class="foot"><div class="wrap">
+  <p>Hollis Index is a service of Timberseek LLC. · 7901 4th St N, Ste 300, St. Petersburg, FL 33702</p>
+  <p><a href="mailto:support@hollisindex.com">support@hollisindex.com</a> · <a href="tel:+17863833084">786.383.3084</a></p>
+  <nav aria-label="Policies"><a href="https://timberseek.co/terms">Terms</a><a href="https://timberseek.co/privacy">Privacy</a><a href="https://timberseek.co/refunds">Refunds</a></nav>
+</div></footer>
+
+<script>
+{
+  const FORM = 'https://formspree.io/f/xgakrrzl', MAX = 100;
+  const $ = id => document.getElementById(id), form = $('ask'), err = $('err');
+  let plan = '';
+  const kind = () => form.elements.kind.value;
+  const sync = () => {
+    const check = kind() === 'check';
+    $('detail_l').textContent = check ? 'Contractor accounts, one per line' : 'Metro or county you cover, and what you supply';
+    $('lien_f').hidden = !check;
+  };
+  document.querySelectorAll('[data-ask]').forEach(a => a.addEventListener('click', () => {
+    $('k_' + a.dataset.ask).checked = true; plan = a.dataset.plan || ''; sync();
+  }));
+  form.addEventListener('change', sync);
+  form.addEventListener('input', e => e.target.removeAttribute('aria-invalid'));
+  const fail = (msg, el) => { err.textContent = msg; err.hidden = false; if (el) { el.setAttribute('aria-invalid', 'true'); el.focus(); } };
+  form.addEventListener('submit', async e => {
+    e.preventDefault(); err.hidden = true;
+    const v = id => $(id).value.trim(), check = kind() === 'check';
+    for (const [id, what] of [['company', 'your company'], ['person', 'your name'], ['email', 'your work email']])
+      if (!v(id)) return fail('Please add ' + what + '.', $(id));
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v('email'))) return fail("That email doesn't look right.", $('email'));
+    const list = v('detail').split('\n').map(s => s.trim()).filter(Boolean);
+    if (!list.length) return fail(check ? 'Add at least one contractor account.' : 'Tell us which metro or county you cover.', $('detail'));
+    if (check && list.length > MAX) return fail('The free check covers up to 100 accounts. Paste your top 100, or email the full list to support@hollisindex.com.', $('detail'));
+    const d = new FormData(), what = check ? 'contractor lien check' : 'market sample';
+    d.append('Request', 'Hollis Index: ' + what);
+    if (plan) d.append('Plan', plan);
+    d.append('Company', v('company'));
+    d.append('Contact', v('person') + ' <' + v('email') + '>' + (v('phone') ? ', ' + v('phone') : ''));
+    if (check && v('liensas')) d.append('Files liens as', v('liensas'));
+    d.append(check ? 'Accounts (' + list.length + ')' : 'Market', list.join('\n'));
+    d.append('_subject', 'Hollis Index ' + what + ': ' + v('company'));
+    d.append('_replyto', v('email'));
+    d.append('_gotcha', $('gotcha').value);
+    $('send').disabled = true; $('send').textContent = 'Sending…';
+    try {
+      const r = await fetch(FORM, { method: 'POST', body: d, headers: { Accept: 'application/json' } });
+      if (!r.ok) throw new Error(r.status);
+      form.hidden = true; $('done').hidden = false; $('done').focus();
+    } catch {
+      $('send').disabled = false; $('send').textContent = 'Send request';
+      fail("That didn't go through. Please try again, or email support@hollisindex.com.");
+    }
+  });
+  sync();
+}
+</script>
+</body>
+</html>
